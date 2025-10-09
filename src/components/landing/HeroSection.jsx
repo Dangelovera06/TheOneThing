@@ -8,9 +8,9 @@ export default function HeroSection() {
     <BeamsBackground intensity="strong" className="min-h-screen">
       <section id="home" className="relative flex items-center">
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-20 md:py-32">
-          <div className="grid lg:grid-cols-1 gap-6 sm:gap-8 items-center text-center">
+          <div className="grid lg:grid-cols-1 gap-4 sm:gap-6 items-center text-center">
             {/* Text Content */}
-            <div className="space-y-4 sm:space-y-6 md:space-y-8">
+            <div className="space-y-3 sm:space-y-4 md:space-y-6">
               {/* Badge */}
               <div className="flex justify-center">
                 <div className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-4 py-1 sm:py-2 bg-blue-600/20 backdrop-blur-sm rounded-full border border-blue-500/30 shadow-lg">
@@ -35,7 +35,7 @@ export default function HeroSection() {
               </p>
 
               {/* CTA Button */}
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-4">
+              <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 justify-center px-4 pt-2">
                 <Button
                   size="lg"
                   className="text-sm sm:text-base md:text-lg px-5 sm:px-8 py-4 sm:py-7 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-xl shadow-blue-500/50 hover:shadow-2xl hover:shadow-purple-500/50 transition-all duration-300 transform hover:scale-105 w-full sm:w-auto"
@@ -45,7 +45,7 @@ export default function HeroSection() {
               </div>
 
               {/* Authority Badges */}
-              <div className="flex flex-col sm:flex-row flex-wrap gap-2 sm:gap-4 pt-3 sm:pt-6 justify-center px-4">
+              <div className="flex flex-col sm:flex-row flex-wrap gap-2 sm:gap-3 pt-2 sm:pt-4 justify-center px-4">
                 <div className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 bg-gray-900/80 backdrop-blur-sm rounded-lg border border-blue-500/30 shadow-lg">
                   <Video className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-blue-400 flex-shrink-0" />
                   <span className="text-[10px] sm:text-sm font-medium text-gray-200">Works with HeyGen, Synthesia & More</span>
