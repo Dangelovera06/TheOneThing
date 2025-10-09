@@ -20,14 +20,14 @@ export default function HeroSection() {
                 </div>
               </div>
 
-              <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight">
+              <h1 className="text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">
                 <span className="text-white block mb-2">Stop Wasting Hours on</span>
                 <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-purple-500 bg-clip-text text-transparent block">
                   Video Scripts That Don't Convert
                 </span>
               </h1>
 
-              <p className="text-2xl md:text-3xl text-gray-200 leading-relaxed max-w-3xl mx-auto font-medium">
+              <p className="text-2xl text-gray-200 leading-relaxed max-w-3xl mx-auto font-medium">
                 The only AI script-writing playbook you'll ever need to turn ideas into high-converting videos.
               </p>
 
