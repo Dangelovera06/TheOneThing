@@ -52,33 +52,6 @@ export default function HeroSection() {
                 </div>
               </div>
             </div>
-
-            {/* Visual */}
-            <div className="relative max-w-3xl mx-auto">
-              <div className="relative z-10 bg-gradient-to-br from-blue-900/50 to-purple-900/50 backdrop-blur-xl rounded-3xl p-8 border border-blue-500/30 shadow-2xl">
-                <div className="space-y-4">
-                  <div className="flex items-center gap-3">
-                    <div className="w-3 h-3 rounded-full bg-red-500" />
-                    <div className="w-3 h-3 rounded-full bg-yellow-500" />
-                    <div className="w-3 h-3 rounded-full bg-green-500" />
-                  </div>
-                  <div className="space-y-3 font-mono text-sm">
-                    <div className="text-blue-400">
-                      <span className="text-purple-400">→</span> Generate persuasive scripts in minutes
-                    </div>
-                    <div className="text-blue-400">
-                      <span className="text-purple-400">→</span> Hook viewers in the first 3 seconds
-                    </div>
-                    <div className="text-blue-400">
-                      <span className="text-purple-400">→</span> Turn viewers into paying customers
-                    </div>
-                    <div className="text-green-400 animate-pulse">
-                      <span className="text-white">✓</span> No more blank page syndrome
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </section>
