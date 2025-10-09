@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Button } from '@/components/ui/button';
 import { Sparkles, Video, Zap } from 'lucide-react';
@@ -26,8 +25,11 @@ export default function HeroSection() {
               </div>
             </div>
 
-            <h1 className="text-8xl md:text-9xl font-extrabold tracking-tighter bg-gradient-to-r from-blue-400 via-purple-400 to-purple-500 bg-clip-text text-transparent">
-              The One Thing
+            <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight">
+              <span className="text-white block mb-2">Stop Wasting Hours on</span>
+              <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-purple-500 bg-clip-text text-transparent block">
+                Video Scripts That Don't Convert
+              </span>
             </h1>
 
             <p className="text-2xl md:text-3xl text-gray-200 leading-relaxed max-w-3xl mx-auto font-medium">
@@ -58,51 +60,28 @@ export default function HeroSection() {
 
           {/* Visual */}
           <div className="relative max-w-3xl mx-auto">
-            <div className="relative bg-gray-900/50 backdrop-blur-xl rounded-3xl shadow-2xl shadow-blue-500/20 overflow-hidden border border-blue-500/20">
-              {/* Split Screen Effect */}
-              <div className="grid grid-cols-2">
-                {/* Before - Struggling */}
-                <div className="bg-gradient-to-br from-gray-800 to-gray-900 p-8 flex flex-col items-center justify-center min-h-[400px] relative">
-                  <div className="absolute top-4 left-4 px-3 py-1 bg-red-500 text-white text-xs font-bold rounded-full">
-                    BEFORE
-                  </div>
-                  <div className="text-center space-y-4">
-                    <div className="w-16 h-16 mx-auto bg-gray-700 rounded-lg animate-pulse" />
-                    <div className="w-32 h-3 bg-gray-700 rounded animate-pulse" />
-                    <div className="w-24 h-3 bg-gray-700 rounded animate-pulse" />
-                    <div className="text-4xl">😰</div>
-                    <p className="text-sm text-gray-400 font-medium">Blank Page<br />Writer's Block</p>
-                  </div>
+            <div className="relative z-10 bg-gradient-to-br from-blue-900/50 to-purple-900/50 backdrop-blur-xl rounded-3xl p-8 border border-blue-500/30 shadow-2xl">
+              <div className="space-y-4">
+                <div className="flex items-center gap-3">
+                  <div className="w-3 h-3 rounded-full bg-red-500" />
+                  <div className="w-3 h-3 rounded-full bg-yellow-500" />
+                  <div className="w-3 h-3 rounded-full bg-green-500" />
                 </div>
-
-                {/* After - Success */}
-                <div className="bg-gradient-to-br from-blue-900/40 to-purple-900/40 p-8 flex flex-col items-center justify-center min-h-[400px] relative">
-                  <div className="absolute top-4 right-4 px-3 py-1 bg-gradient-to-r from-blue-600 to-purple-600 text-white text-xs font-bold rounded-full">
-                    AFTER
+                <div className="space-y-3 font-mono text-sm">
+                  <div className="text-blue-400">
+                    <span className="text-purple-400">→</span> Generate persuasive scripts in minutes
                   </div>
-                  <div className="text-center space-y-4">
-                    <div className="w-16 h-16 mx-auto bg-gradient-to-r from-blue-500 to-purple-500 rounded-lg flex items-center justify-center shadow-lg shadow-blue-500/50">
-                      <Sparkles className="w-8 h-8 text-white" />
-                    </div>
-                    <div className="space-y-2">
-                      <div className="w-32 h-2 bg-gradient-to-r from-blue-400 to-purple-400 rounded shadow-lg shadow-blue-400/30" />
-                      <div className="w-28 h-2 bg-gradient-to-r from-blue-400 to-purple-400 rounded shadow-lg shadow-blue-400/30" />
-                      <div className="w-24 h-2 bg-gradient-to-r from-blue-400 to-purple-400 rounded shadow-lg shadow-blue-400/30" />
-                    </div>
-                    <div className="text-4xl">🚀</div>
-                    <p className="text-sm font-medium text-blue-300">
-                      Professional Scripts<br />In Minutes
-                    </p>
+                  <div className="text-blue-400">
+                    <span className="text-purple-400">→</span> Hook viewers in the first 3 seconds
+                  </div>
+                  <div className="text-blue-400">
+                    <span className="text-purple-400">→</span> Turn viewers into paying customers
+                  </div>
+                  <div className="text-green-400 animate-pulse">
+                    <span className="text-white">✓</span> No more blank page syndrome
                   </div>
                 </div>
               </div>
-            </div>
-
-            {/* Floating Badge */}
-            <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-blue-600 to-purple-600 px-6 py-3 rounded-full shadow-xl shadow-purple-500/50 border border-blue-400/30">
-              <p className="text-sm font-bold text-white">
-                ⚡ Proven Framework
-              </p>
             </div>
           </div>
         </div>

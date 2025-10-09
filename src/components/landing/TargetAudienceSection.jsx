@@ -36,54 +36,49 @@ export default function TargetAudienceSection() {
   ];
 
   return (
-    <section id="for-who" className="py-24 bg-black relative overflow-hidden">
+    <section id="for-who" className="py-32 bg-black relative overflow-hidden">
       {/* Ambient Background */}
       <div className="absolute inset-0">
         <div className="absolute top-1/4 left-10 w-[500px] h-[500px] bg-blue-600/20 rounded-full blur-3xl" />
         <div className="absolute bottom-1/4 right-10 w-[500px] h-[500px] bg-purple-600/20 rounded-full blur-3xl" />
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-6 text-center">
-        <div className="mb-16">
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-blue-600/20 to-purple-600/20 backdrop-blur-sm rounded-full mb-6 border border-blue-500/30">
-            <span className="text-sm font-semibold text-blue-300">
+      <div className="relative max-w-7xl mx-auto px-6">
+        {/* Centered Header */}
+        <div className="mb-20 text-center mx-auto max-w-4xl">
+          <div className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-600/20 to-purple-600/20 backdrop-blur-sm rounded-full mb-8 border border-blue-500/30">
+            <span className="text-base font-semibold text-blue-300 tracking-wide">
               WHO THIS IS FOR
             </span>
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          <h2 className="text-5xl md:text-6xl font-bold text-white mb-8 leading-tight">
             Perfect for These Professionals
           </h2>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+          <p className="text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
             Whether you're building authority, scaling your business, or serving clients - this playbook is your shortcut to professional video content.
           </p>
         </div>
 
-        <div className="max-w-4xl mx-auto grid grid-cols-1 gap-6 text-left">
+        {/* Centered Grid of Bigger Cards */}
+        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {audiences.map((audience, index) => (
             <div
               key={index}
-              className="group bg-gray-900/50 backdrop-blur-sm border-2 border-gray-800 rounded-3xl p-6 hover:border-purple-600/50 hover:shadow-2xl hover:shadow-purple-500/20 transition-all duration-300 transform hover:-translate-y-2"
+              className="group bg-gray-900/50 backdrop-blur-sm border-2 border-gray-800 rounded-3xl p-10 hover:border-purple-600/50 hover:shadow-2xl hover:shadow-purple-500/20 transition-all duration-300 transform hover:-translate-y-3 text-center"
             >
-              <div className="flex flex-col md:flex-row items-center gap-6">
-                {/* Icon */}
-                <div className={`w-16 h-16 flex-shrink-0 bg-gradient-to-r ${audience.gradient} rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
-                  <audience.icon className="w-8 h-8 text-white" />
-                </div>
-                
-                {/* Text Content */}
-                <div className="flex-grow text-center md:text-left">
-                  <h3 className="text-xl font-bold text-white mb-1">
-                    {audience.title}
-                  </h3>
-                  <p className="text-gray-400 leading-relaxed">
-                    {audience.description}
-                  </p>
-                </div>
-
-                {/* Arrow */}
-                <div className="hidden lg:block text-purple-400 opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform -translate-x-4 group-hover:translate-x-0">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                </div>
+              {/* Icon */}
+              <div className={`w-20 h-20 mx-auto mb-6 bg-gradient-to-r ${audience.gradient} rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                <audience.icon className="w-10 h-10 text-white" />
+              </div>
+              
+              {/* Text Content */}
+              <div>
+                <h3 className="text-2xl font-bold text-white mb-4 leading-tight">
+                  {audience.title}
+                </h3>
+                <p className="text-gray-400 leading-relaxed text-base">
+                  {audience.description}
+                </p>
               </div>
             </div>
           ))}
