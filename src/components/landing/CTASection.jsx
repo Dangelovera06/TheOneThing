@@ -49,7 +49,7 @@ export default function CTASection() {
           </div>
         </div>
 
-        <a href="https://whop.com/the-one-thing-573c/the-one-thing-blueprint/" target="_blank" rel="noopener noreferrer">
+        <a href="https://whop.com/checkout/plan_RsH9sJTGxniN0?d2c=true" target="_blank" rel="noopener noreferrer">
           <Button
             size="lg"
             className="text-xl px-12 py-8 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-2xl hover:shadow-purple-500/50 transition-all duration-300 transform hover:scale-105 mb-6"

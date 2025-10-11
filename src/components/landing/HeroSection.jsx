@@ -32,7 +32,7 @@ export default function HeroSection() {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="https://whop.com/the-one-thing-573c/the-one-thing-blueprint/" target="_blank" rel="noopener noreferrer">
+                <a href="https://whop.com/checkout/plan_RsH9sJTGxniN0?d2c=true" target="_blank" rel="noopener noreferrer">
                   <Button
                     size="lg"
                     className="text-lg px-8 py-7 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-xl shadow-blue-500/50 hover:shadow-2xl hover:shadow-purple-500/50 transition-all duration-300 transform hover:scale-105"
