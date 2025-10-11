@@ -2,6 +2,7 @@
 import React from 'react';
 import Navigation from '../components/landing/Navigation';
 import HeroSection from '../components/landing/HeroSection';
+import VideoSection from '../components/landing/VideoSection';
 import ProblemSection from '../components/landing/ProblemSection';
 import SolutionSection from '../components/landing/SolutionSection';
 import TargetAudienceSection from '../components/landing/TargetAudienceSection';
@@ -13,6 +14,7 @@ export default function Landing() {
     <div className="min-h-screen bg-black">
       <Navigation />
       <HeroSection />
+      <VideoSection />
       <ProblemSection />
       <SolutionSection />
       <TargetAudienceSection />
