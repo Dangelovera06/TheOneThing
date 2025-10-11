@@ -49,12 +49,14 @@ export default function CTASection() {
           </div>
         </div>
 
-        <Button
-          size="lg"
-          className="text-xl px-12 py-8 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-2xl hover:shadow-purple-500/50 transition-all duration-300 transform hover:scale-105 mb-6"
-        >
-          GET INSTANT ACCESS NOW
-        </Button>
+        <a href="https://whop.com/the-one-thing-573c/the-one-thing-blueprint/" target="_blank" rel="noopener noreferrer">
+          <Button
+            size="lg"
+            className="text-xl px-12 py-8 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-2xl hover:shadow-purple-500/50 transition-all duration-300 transform hover:scale-105 mb-6"
+          >
+            GET INSTANT ACCESS NOW
+          </Button>
+        </a>
 
         <div className="flex items-center justify-center gap-2 text-sm text-gray-300">
           <Lock className="w-4 h-4" />

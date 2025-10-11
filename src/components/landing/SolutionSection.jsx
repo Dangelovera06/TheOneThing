@@ -72,12 +72,14 @@ export default function SolutionSection() {
               <p className="text-xl text-blue-100 mb-8">
                 Get instant access to the complete playbook and start creating converting videos today.
               </p>
-              <Button
-                size="lg"
-                className="text-lg px-8 py-7 bg-white text-purple-600 hover:bg-blue-50 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105"
-              >
-                GET THE PLAYBOOK NOW - $47
-              </Button>
+              <a href="https://whop.com/the-one-thing-573c/the-one-thing-blueprint/" target="_blank" rel="noopener noreferrer">
+                <Button
+                  size="lg"
+                  className="text-lg px-8 py-7 bg-white text-purple-600 hover:bg-blue-50 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105"
+                >
+                  GET THE PLAYBOOK NOW - $47
+                </Button>
+              </a>
               <p className="mt-6 text-sm text-blue-200">
                 <CheckCircle2 className="w-4 h-4 inline mr-2" />
                 Instant Digital Download • Money-Back Guarantee
