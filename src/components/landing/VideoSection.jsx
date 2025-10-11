@@ -8,11 +8,11 @@ export default function VideoSection() {
     { src: '/hero-video-alt.mp4', title: 'Video 2' }
   ];
 
-  // Auto-scroll every 8 seconds
+  // Auto-scroll every 4 seconds
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentVideo((prev) => (prev + 1) % videos.length);
-    }, 8000);
+    }, 4000);
 
     return () => clearInterval(interval);
   }, [videos.length]);
