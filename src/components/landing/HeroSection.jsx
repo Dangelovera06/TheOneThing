@@ -2,6 +2,7 @@ import React from 'react';
 import { Button } from '@/components/ui/button';
 import { Sparkles, Video, Zap } from 'lucide-react';
 import { BeamsBackground } from '@/components/ui/beams-background';
+import AnimatedUnderline from './AnimatedUnderline';
 
 export default function HeroSection() {
   return (
@@ -22,8 +23,9 @@ export default function HeroSection() {
 
               <h1 className="text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">
                 <span className="text-white block mb-2">Stop Wasting Hours on</span>
-                <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-purple-500 bg-clip-text text-transparent block">
+                <span className="relative inline-block bg-gradient-to-r from-blue-400 via-purple-400 to-purple-500 bg-clip-text text-transparent">
                   Video Scripts That Don't Convert
+                  <AnimatedUnderline className="absolute left-0 -bottom-6 w-full h-[60px] overflow-visible pointer-events-none" />
                 </span>
               </h1>
 
